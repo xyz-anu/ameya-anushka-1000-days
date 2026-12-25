@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8f3ed" />
+    <title>Anushka & Ameya - 1000 Days</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div
+      class="welcome"
+      id="welcome"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Welcome surprise"
+    >
+      <div class="welcome-orbit orbit-one"></div>
+      <div class="welcome-orbit orbit-two"></div>
+      <div class="welcome-card reveal visible">
+        <p class="eyebrow">A little surprise for you</p>
+        <div class="opening-heart" aria-hidden="true">♥</div>
+        <h1>Hey, Anushka.</h1>
+        <p>
+          This one is for every smile, every memory, and every beautiful day
+          with you.
+        </p>
+        <button class="open-button" id="open-surprise" type="button">
+          <span>Open my heart</span>
+          <b aria-hidden="true">→</b>
+        </button>
+      </div>
+    </div>
+    <main>
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Ameya and Anushka home"
+          >A <span>&</span> A</a
+        >
+        <div class="nav-links">
+          <a href="#story">Our story</a>
+          <a href="#moments">Moments</a>
+          <a href="#videos">Videos</a>
+          <a href="#surprise">Surprises</a>
+        </div>
+      </nav>
+
+      <section class="hero" id="top">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">One beautiful chapter</p>
+          <h1>Anushka <em>&</em><br />Ameya</h1>
+          <p class="hero-subtitle">
+            A little celebration of everything we have been, and all that is
+            still to come.
+          </p>
+          <a class="text-link" href="#story"
+            >Open our story <span aria-hidden="true">↓</span></a
+          >
+        </div>
+
+        <div class="hero-art reveal">
+          <div class="arch">
+            <img
+              src="1000 - 1/20241127_175351.jpg"
+              alt="Ameya and Anushka together"
+            />
+          </div>
+          <p class="handwritten">our favorite memory</p>
+        </div>
+
+        <div class="counter reveal" aria-live="polite">
+          <p>Together for</p>
+          <strong id="day-count">—</strong>
+          <span>days</span>
+        </div>
+      </section>
+
+      <section class="story" id="story">
+        <div class="section-heading reveal">
+          <p class="eyebrow">31 March 2024</p>
+          <h2>The day our forever began.</h2>
+        </div>
+
+        <div class="story-grid">
+          <div class="story-image reveal">
+            <img
+              src="1000 - 1/20241019_121238.jpg"
+              alt="A happy memory together"
+              loading="lazy"
+            />
+          </div>
+          <article class="story-card reveal">
+            <p class="chapter">Chapter 1000</p>
+            <h3>A thousand little moments.</h3>
+            <p>
+              A thousand ordinary days made extraordinary simply because I get
+              to live them with you. Through every laugh, every trip, every
+              quiet moment and every adventure we kept choosing each other.
+            </p>
+            <p>
+              If I could relive a moment, I would choose the next one with you.
+              I love YOU cutieee. I love you more than words can express. Happy
+              1000 days my goaduu.
+            </p>
+            <div class="signature">Ameya</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="moments" id="moments">
+        <div class="section-heading reveal">
+          <p class="eyebrow">The memories</p>
+          <h2>Us, in frames.</h2>
+        </div>
+
+        <div
+          class="category-tabs reveal"
+          role="tablist"
+          aria-label="Photo categories"
+        >
+          <button
+            class="category-tab active"
+            type="button"
+            data-category="story"
+            role="tab"
+            aria-selected="true"
+          >
+            Our story
+          </button>
+          <button
+            class="category-tab"
+            type="button"
+            data-category="together"
+            role="tab"
+            aria-selected="false"
+          >
+            Together
+          </button>
+          <button
+            class="category-tab"
+            type="button"
+            data-category="portraits"
+            role="tab"
+            aria-selected="false"
+          >
+            Anushka
+          </button>
+          <button
+            class="category-tab"
+            type="button"
+            data-category="selfies"
+            role="tab"
+            aria-selected="false"
+          >
+            Selfies
+          </button>
+          <button
+            class="category-tab"
+            type="button"
+            data-category="sweet"
+            role="tab"
+            aria-selected="false"
+          >
+            Sweet moments
+          </button>
+        </div>
+
+        <div class="gallery" id="photo-gallery" aria-live="polite"></div>
+        <div class="gallery-actions">
+          <button class="outline-button" id="show-more-photos" type="button">
+            More memories
+          </button>
+          <button
+            class="text-button"
+            id="surprise-memory"
+            type="button"
+            disabled
+          >
+            Surprise me with a memory <span aria-hidden="true">✦</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="reasons" id="reasons">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Tiny reasons, endless love</p>
+          <h2>A thousand ways<br /><em>you feel like home.</em></h2>
+        </div>
+        <div class="reason-grid">
+          <article class="reason-card reveal">
+            <span>01</span>
+            <p>The way your smile changes an ordinary day.</p>
+          </article>
+          <article class="reason-card reveal">
+            <span>02</span>
+            <p>Your laugh, because it has always been my favorite sound.</p>
+          </article>
+          <article class="reason-card reveal">
+            <span>03</span>
+            <p>The comfort of knowing that we are a team.</p>
+          </article>
+          <article class="reason-card reveal">
+            <span>04</span>
+            <p>Every silly conversation that became a memory.</p>
+          </article>
+          <article class="reason-card reveal">
+            <span>05</span>
+            <p>The courage to choose each other, again and again.</p>
+          </article>
+          <article class="reason-card reveal">
+            <span>06</span>
+            <p>All the adventures still waiting for us.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="videos" id="videos">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Moving memories</p>
+          <h2>Little pieces of us.</h2>
+        </div>
+        <div
+          class="category-tabs video-tabs reveal"
+          role="tablist"
+          aria-label="Video categories"
+        >
+          <button
+            class="category-tab active"
+            type="button"
+            data-video-category="together"
+            role="tab"
+            aria-selected="true"
+          >
+            Our moments
+          </button>
+          <button
+            class="category-tab"
+            type="button"
+            data-video-category="her"
+            role="tab"
+            aria-selected="false"
+          >
+            Anushka’s clips
+          </button>
+        </div>
+        <div class="video-grid" id="video-grid"></div>
+        <div class="gallery-actions">
+          <button class="outline-button" id="show-more-videos" type="button">
+            More little films
+          </button>
+        </div>
+      </section>
+
+      <section class="surprise" id="surprise">
+        <div class="flower-gift reveal">
+          <div class="flower-copy">
+            <p class="eyebrow">A little delivery for Anushka</p>
+            <h2>Flowers for you,<br /><em>just because.</em></h2>
+            <p>
+              A screen-sized bouquet for the girl who makes ordinary days feel a
+              little brighter.
+            </p>
+            <button class="flower-button" id="flower-button" type="button">
+              Unwrap your bouquet <span aria-hidden="true">✿</span>
+            </button>
+          </div>
+          <div class="bouquet-scene" id="bouquet-scene">
+            <div class="bouquet-flowers" aria-hidden="true">
+              <span>🌷</span>
+              <span>🌼</span>
+              <span>🌸</span>
+              <span>🌹</span>
+              <span>🌷</span>
+            </div>
+            <div class="bouquet-stems" aria-hidden="true"></div>
+            <div class="bouquet-wrap" aria-hidden="true"></div>
+            <p class="bouquet-message" id="bouquet-message" aria-live="polite">
+              Sealed with love, delivered with a smile.
+            </p>
+          </div>
+        </div>
+
+        <div class="date-roulette reveal">
+          <div class="roulette-copy">
+            <p class="eyebrow">A little plan for two</p>
+            <h2>Spin for your<br /><em>next date.</em></h2>
+            <p>
+              Pick a tiny adventure for your next time together—even if it has
+              to happen over a call.
+            </p>
+            <button class="roulette-button" id="spin-date" type="button">
+              Spin the date wheel <span aria-hidden="true">↻</span>
+            </button>
+          </div>
+          <div class="roulette-result">
+            <div class="date-wheel" id="date-wheel" aria-hidden="true">
+              <span class="wheel-heart">♥</span>
+            </div>
+            <p class="date-idea" id="date-idea" aria-live="polite">
+              Your next little adventure is one spin away.
+            </p>
+          </div>
+        </div>
+
+        <div class="hug-delivery reveal" id="hug-delivery">
+          <div class="hug-copy">
+            <p class="eyebrow">Priority delivery · no miles too many</p>
+            <h2>One long-distance<br /><em>hug, coming up.</em></h2>
+            <p>
+              Distance may get the map, but it does not get the final say. Press
+              to send a little squeeze from Ameya.
+            </p>
+            <button class="hug-button" id="hug-button" type="button">
+              Send a hug <span aria-hidden="true">♥</span>
+            </button>
+          </div>
+          <div class="hug-tracker">
+            <div class="hug-route" aria-hidden="true">
+              <span class="hug-stop">A</span>
+              <span class="hug-track"><span id="hug-progress"></span></span>
+              <span class="hug-stop">A</span>
+              <span class="hug-icon" id="hug-icon">🫂</span>
+            </div>
+            <p class="hug-status" id="hug-status" aria-live="polite">
+              Courier on standby. Awaiting a hug request.
+            </p>
+            <p class="hug-caption">Estimated delivery: one heartbeat.</p>
+          </div>
+        </div>
+
+        <div class="love-court reveal" id="love-court">
+          <div class="court-file">
+            <p class="court-docket">Case No. 1000-L · Filed with affection</p>
+            <p class="eyebrow">The extremely unofficial</p>
+            <h2>Ameya vs.<br /><em>Anushka.</em></h2>
+            <p class="court-charge">
+              Charges include stealing one heart, causing spontaneous smiling at
+              the phone, and being unfairly adorable.
+            </p>
+            <p class="court-jury">
+              Jury: Ameya. Objectivity: deeply questionable.
+            </p>
+          </div>
+          <div class="court-verdict">
+            <div class="verdict-stamp" id="verdict-stamp" aria-hidden="true">
+              GUILTY <span>♥</span>
+            </div>
+            <p class="verdict-copy" id="court-verdict" aria-live="polite">
+              The court is ready to hear the case.
+            </p>
+            <button class="court-button" id="court-button" type="button">
+              Hear the verdict
+            </button>
+          </div>
+        </div>
+
+        <div class="compliment-kiosk reveal">
+          <div class="kiosk-heading">
+            <p class="eyebrow">The highly official department of</p>
+            <h2>Missing<br /><em>Anushka.</em></h2>
+            <p>Emergency compliments, dispensed with absolutely no chill.</p>
+          </div>
+          <div
+            class="compliment-ticket"
+            id="compliment-ticket"
+            aria-live="polite"
+          >
+            <span class="ticket-stamp">URGENT ♥</span>
+            <p class="ticket-label">A VERY IMPORTANT NOTICE</p>
+            <p class="compliment-output" id="compliment-output">
+              Press the button. The department insists.
+            </p>
+            <span class="ticket-signature"
+              >— The Ameya Appreciation Bureau</span
+            >
+          </div>
+          <button
+            class="dispense-button"
+            id="dispense-compliment"
+            type="button"
+          >
+            Deploy one compliment <span aria-hidden="true">!</span>
+          </button>
+          <p class="kiosk-footnote">
+            Side effects may include smiling at your screen and one boyfriend
+            feeling very proud.
+          </p>
+        </div>
+
+        <div class="fortune-box reveal">
+          <div class="fortune-copy">
+            <p class="eyebrow">A tiny forecast from the future</p>
+            <h2>Crack open<br /><em>a little luck.</em></h2>
+            <p>
+              The fortune cookie has been briefed on your excellent love story.
+            </p>
+            <button class="fortune-button" id="fortune-button" type="button">
+              Crack the cookie <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+          <div class="fortune-display">
+            <div class="fortune-cookie" id="fortune-cookie" aria-hidden="true">
+              🥠
+            </div>
+            <p
+              class="fortune-message"
+              id="fortune-message"
+              aria-live="polite"
+              aria-atomic="true"
+            >
+              A little something is waiting inside.
+            </p>
+          </div>
+        </div>
+
+        <div class="surprise-notes">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Open whenever you need one</p>
+            <h2>A few little reminders.</h2>
+          </div>
+          <div class="note-grid">
+            <button
+              class="note-card reveal"
+              type="button"
+              aria-expanded="false"
+            >
+              <span class="note-prompt">Open when you miss me <b>＋</b></span>
+              <span class="note-message"
+                >Close your eyes for a second and remember: somewhere, someone
+                is smiling because you’re in his life. That someone is me.</span
+              >
+            </button>
+            <button
+              class="note-card reveal"
+              type="button"
+              aria-expanded="false"
+            >
+              <span class="note-prompt"
+                >Open when you need a smile <b>＋</b></span
+              >
+              <span class="note-message"
+                >You have made so many of my ordinary days feel like the best
+                days. I hope this little note gives one back to you.</span
+              >
+            </button>
+            <button
+              class="note-card reveal"
+              type="button"
+              aria-expanded="false"
+            >
+              <span class="note-prompt"
+                >Open when you dream about us <b>＋</b></span
+              >
+              <span class="note-message"
+                >There are still so many firsts, little adventures, and quiet
+                evenings I can’t wait to share with you. The best chapter is
+                still being written.</span
+              >
+            </button>
+          </div>
+        </div>
+        <div class="envelope-wrap reveal">
+          <p class="eyebrow">And one more, just for you</p>
+          <button
+            class="envelope"
+            id="envelope"
+            type="button"
+            aria-label="Open the love letter"
+          >
+            <span class="envelope-back"></span>
+            <span class="envelope-front"></span>
+            <span class="seal">A</span>
+          </button>
+          <p class="envelope-hint">Tap to open</p>
+        </div>
+        <div class="secret-gift reveal" id="secret-gift">
+          <p class="eyebrow">Psst... one last little secret</p>
+          <p class="secret-gift-clue">
+            There’s a tiny Christmas gift tucked near the very end of the
+            Surprises section. Tap the wrapped box to open it.
+          </p>
+          <button
+            class="secret-gift-button"
+            id="secret-gift-button"
+            type="button"
+            aria-expanded="false"
+            aria-controls="secret-gift-message"
+          >
+            <span class="gift-art" aria-hidden="true">
+              <span class="gift-lid"></span>
+              <span class="gift-box-base"></span>
+              <span class="gift-ribbon"></span>
+              <span class="gift-bow"></span>
+            </span>
+            <span class="gift-button-label">Open your gift</span>
+          </button>
+          <p
+            class="secret-gift-message"
+            id="secret-gift-message"
+            aria-hidden="true"
+            aria-live="polite"
+          >
+            Anushka, you’re my Santa—you make me so, so happy, give me
+            everything I could want, and make me feel complete.
+          </p>
+        </div>
+      </section>
+
+      <section class="forever" id="forever">
+        <div class="forever-inner reveal">
+          <p class="eyebrow">To our next chapter</p>
+          <h2>Here’s to every<br /><em>day after.</em></h2>
+          <p>
+            For all the tomorrows, all the dreams, and all the love still
+            waiting for us.
+          </p>
+          <button class="love-button" id="love-button" type="button">
+            Send a little love <span>♥</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <div
+      class="letter-modal"
+      id="letter-modal"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="letter-title"
+    >
+      <button
+        class="letter-close"
+        id="letter-close"
+        type="button"
+        aria-label="Close the letter"
+      >
+        ×
+      </button>
+      <article class="letter" id="letter" tabindex="-1">
+        <h2 id="letter-title">
+          To My Anushka, My Favorite Person <span>♥</span>
+        </h2>
+        <div class="letter-copy">
+          <p>
+            My dearest Anushka, 1,000 days. Just think about it. A thousand days
+            of us. A thousand days of loving you, annoying you, laughing with
+            you, learning from you, missing you, and finding a thousand new
+            reasons to fall in love with you all over again.
+          </p>
+          <p>
+            Sometimes I sit and think about how beautifully unexpected our story
+            was. Two people in the same B.Tech classroom, Division A. Roll
+            Number 9 and Roll Number 31. Who would have thought that two people
+            who once exchanged little glances and smiles would eventually become
+            each other's favorite person, biggest supporter, and perhaps the
+            most important part of each other's lives?
+          </p>
+          <p>
+            I still love the way our story began. Those classroom glances, your
+            Instagram follow, the little eye blinks, my silly smiles, our shared
+            dark humor, the endless reels, and our mutual obsession with babies.
+            We had no idea that all those little moments were slowly building
+            something so extraordinary.
+          </p>
+          <p>
+            And then came March 19, 2024. That phone call. That confession. That
+            feeling of finally knowing that what we felt for each other was
+            real. I remember our first date at McDonald's, the letter I wrote
+            for you, the chocolates, and the nervous excitement of telling you
+            how much you meant to me. And then March 31, 2024, when we
+            officially became US. If I could go back in time, I would relive
+            every single one of those moments. Every smile, every awkward
+            conversation, every little glance. I wouldn't change a thing.
+          </p>
+          <p>
+            I miss our ordinary days more than I can explain. Studying together,
+            eating together, drinking tea, spending entire days with each other,
+            those endless conversations, and those late-night calls when neither
+            of us really wanted to say goodbye. We didn't need extraordinary
+            plans to be happy. Just having each other around was enough.
+          </p>
+          <p>
+            And Anushka, there's something I really want you to know. I admire
+            you. Not just because you're beautiful, although honestly, I could
+            spend an entire lifetime talking about your eyes, your smile, your
+            laugh, your lips, your lipstick, and the way you wear your bindi. I
+            think you're the prettiest girl I've ever seen. But I love the
+            person you are even more. I love your kindness, your intelligence,
+            your honesty, your consideration, and the way you take care of me. I
+            love how you share everything with me. I love how you teach me
+            things, help me improve, and sometimes practically spoon-feed me all
+            the little things I should know. You make me want to become a better
+            person.
+          </p>
+          <p>
+            And thank you. Thank you for staying beside me even during our rough
+            patches. Thank you for understanding me when I couldn't explain
+            myself. Thank you for believing in me, supporting me, and never
+            making me feel like I had to face everything alone. You have been my
+            strength in ways I probably haven't expressed enough.
+          </p>
+          <p>
+            Today, we're in two different countries. You're at Columbia, living
+            a dream you've worked so hard for, and I'm here at the University of
+            Bristol, trying to build mine. I know distance isn't always easy. I
+            miss the days when I could simply meet you, have tea with you, study
+            beside you, or just look at you and smile. But if there's one thing
+            these 1,000 days have taught me, it's that loving someone isn't just
+            about being physically close. It's about choosing them, supporting
+            their dreams, celebrating their achievements, and continuing to hold
+            their hand even when thousands of miles separate you. And I promise
+            you, I'll keep choosing you.
+          </p>
+          <p>
+            I want to celebrate your smallest achievements and your biggest
+            victories. I want to be there when you're happy, when you're
+            stressed, when you're tired, when things go wrong, and when life
+            surprises you with something beautiful. I want more McDonald's
+            dates. More tea. More stupid jokes. More reels. More late-night
+            calls. More photographs. More adventures. More arguments that end in
+            laughter. More everything with you.
+          </p>
+          <p>
+            I want to see you achieve everything you've ever dreamed of. I want
+            to travel the world with you, discover new places, try new food,
+            make silly memories, and eventually look back at all these
+            photographs with you and say, "Look how far we've come." I don't
+            know exactly what the future has planned for us. But I know what I
+            want from it. I want you in it. I want the ordinary Tuesdays, the
+            difficult Mondays, the exciting weekends, the unexpected adventures,
+            and all the little moments in between. I want to grow with you,
+            learn with you, and build a life where we never stop choosing each
+            other.
+          </p>
+          <p>
+            If someone asked me what my favorite thing about these last 1,000
+            days was, I wouldn't be able to name just one. It was you. All of it
+            was you. And if I had to go back to that classroom and choose all
+            over again, I'd still look for Roll Number 31.
+          </p>
+          <p>
+            Happy 1,000 days, my love. Thank you for being my favorite hello, my
+            hardest goodbye, my safest place, my biggest motivation, and my
+            favorite person in this entire world. I love you more than these
+            words could ever explain.
+          </p>
+          <p class="letter-signature">
+            Yours, today, tomorrow, and for all the days that follow.<br />Your
+            Ameya. <span>♥</span>
+          </p>
+        </div>
+      </article>
+    </div>
+
+    <div
+      class="lightbox"
+      id="lightbox"
+      aria-hidden="true"
+      role="dialog"
+      aria-label="Photo preview"
+    >
+      <button class="lightbox-close" type="button" aria-label="Close photo">
+        ×
+      </button>
+      <img id="lightbox-image" alt="" />
+    </div>
+
+    <script src="photo-library.js"></script>
+    <script src="videos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
